@@ -1,0 +1,7 @@
+prefix,action,fields,total_bits
+10,zero difference,none,2
+00,reuse width,W,2+W
+01,new width,6+W,8+W
+110,NaN,none,3
+1110,+infinity,none,4
+11110,-infinity,none,5

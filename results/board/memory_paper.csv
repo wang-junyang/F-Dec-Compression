@@ -1,0 +1,7 @@
+algorithm,encode_code,decode_code,unique_code,static,estimated_encode_stack,estimated_decode_stack,total_excluding_heap
+Chimp,818,668,1436,184,172,120,1792
+Elf,1620,1072,2408,541,632,544,3581
+SElf*,3960,2072,5278,1013,1656,816,7947
+DeXOR-checked,4762,1648,5530,11392,488,216,17410
+F-Dec,2732,2026,3806,336,440,536,4678
+F-Dec-DO-scalar,4080,1704,4166,352,504,364,5022

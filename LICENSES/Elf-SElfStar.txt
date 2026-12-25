@@ -1,0 +1,35 @@
+Elf and SElf* — noncommercial research permission
+
+The upstream authors gave the F-Dec team written permission to adapt their
+code and distribute it as part of this research repository for noncommercial
+purposes. The permission is specific to this project. It is not an Apache-2.0
+license or a general license to redistribute these implementations. Contact
+the upstream authors for commercial use or reuse outside this permission.
+
+Covered files, relative to both compress/ and board/NORENV/Elf/paper_codecs/:
+
+    elf/elf.c, elf/elf.h
+    selfstar/selfstar.c, selfstar/selfstar.h
+    elf_decimal.h (shared decimal helpers)
+
+The F-Dec team ported the Java implementations to C, adapted them to the
+project's per-sample encoder and storage interfaces, and provided versions
+for the host and the microcontroller. The Java repositories and datasets
+are not bundled. This permission concerns code, not dataset licenses.
+
+Upstream implementations and publications
+
+Elf
+https://github.com/Spatio-Temporal-Lab/elf/tree/64e0d6004be322d9d8eaf9931e371df202f1a0eb
+Ruiyuan Li, Zheng Li, Yi Wu, Chao Chen, and Yu Zheng.
+Elf: Erasing-Based Lossless Floating-Point Compression.
+Proceedings of the VLDB Endowment 16(7), 1763–1776, 2023.
+https://doi.org/10.14778/3587136.3587149
+
+SElf*
+https://github.com/Spatio-Temporal-Lab/SElfStar/tree/912d2fe5ccc7a30165c146e900bb7cc39cf50b8b
+Zheng Li, Ruiyuan Li, Xiaolong Xu, Yi Wu, Chao Chen, Tong Liu,
+Jiaxing Shang, and Yu Zheng.
+Adaptive Encoding Strategies for Lossless Floating-Point Compression.
+IEEE Internet of Things Journal 12(14), 26071–26085, 2025.
+https://doi.org/10.1109/JIOT.2025.3554999

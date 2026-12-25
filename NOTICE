@@ -1,0 +1,15 @@
+F-Dec: Source-Side Lossless Compression of Floating-Point Time Series for IoT Systems
+Paper authors: WANG Junyang, HUANG Hao, PAN Yanqi, ZOU Xiangyu, and XIA Wen
+Copyright 2026 the F-Dec contributors
+
+This distribution includes modified Ryū code, Copyright 2018 Ulf Adams,
+and a C adaptation of DeXOR, Copyright (c) 2026 SuDIS Group at Zhejiang
+University. See THIRD_PARTY.md for the source locations, separate terms,
+and exclusions. The external NORENV board support package is not bundled.
+
+The C ports of Elf and SElf* and their shared decimal helpers are adapted
+from Spatio-Temporal Lab's implementations and included by permission for
+noncommercial use only. See LICENSES/Elf-SElfStar.txt for credits and scope.
+
+Chimp: Panagiotis Liakos, C port with modified stream I/O (Apache-2.0).
+BtrBlocks: Copyright (c) 2023 Adnan Alhomssi, David Sauerwein, Maximilian Kuschewski, Viktor Leis (MIT).

@@ -1,0 +1,3 @@
+algorithm,medium,cases,max_us,cycles,dataset,scenario,round,block,values
+F-Dec,nor,20286,604.305,241722,Bitcoin-Price,empty-tail-bitmap-boundary,1,7,236
+F-Dec-DO,nor,12903,387.3,154920,Air-Pressure,empty-tail-bitmap-boundary,2,7,150

@@ -1,0 +1,1635 @@
+{
+  "Air-pressure": {
+    "n": 95000,
+    "nonzero": 94999,
+    "reference": 94999,
+    "common": 94999,
+    "fractional": 94999,
+    "reciprocal_misses": 46245,
+    "fdec": {
+      "matches": 94999,
+      "rejected_pair_mismatches": 0,
+      "count_width": 23.614690680954535,
+      "r4": {
+        "sha256": "54d377271ec021e78a0b5f8f5592b4e2162bf4902bac05d56c365ffb29a21a42",
+        "changes": 102,
+        "exponent": 5623,
+        "payload": 921170,
+        "width": 50724,
+        "total": 1167592
+      },
+      "r0": {
+        "sha256": "bbcf04e30e7d577bf75d2ff0c60ffb546393e0a6a5e5c9b71f5584a9750af753",
+        "changes": 12748,
+        "exponent": 196741,
+        "payload": 1074236,
+        "width": 122784,
+        "total": 1583832
+      }
+    },
+    "pde": {
+      "matches": 47828,
+      "rejected_pair_mismatches": 46245,
+      "count_width": 25.258676407120074,
+      "r4": {
+        "sha256": "dde6236d92ce7f91f01e243ce8c3036fa5af5ba3434a9114f456f843bd43c316",
+        "changes": 34907,
+        "exponent": 525695,
+        "payload": 1635879,
+        "width": 286488,
+        "total": 2638136
+      },
+      "r0": {
+        "sha256": "9f760b658e49b9e56276f1ff0cc27fa9c8d2dcb2054f24b1a9857beb4496322a",
+        "changes": 50111,
+        "exponent": 774677,
+        "payload": 1843527,
+        "width": 300258,
+        "total": 3108536
+      }
+    },
+    "ryu": {
+      "matches": 94999,
+      "rejected_pair_mismatches": 0,
+      "count_width": 23.614690680954535,
+      "r4": {
+        "sha256": "54d377271ec021e78a0b5f8f5592b4e2162bf4902bac05d56c365ffb29a21a42",
+        "changes": 102,
+        "exponent": 5623,
+        "payload": 921170,
+        "width": 50724,
+        "total": 1167592
+      },
+      "r0": {
+        "sha256": "bbcf04e30e7d577bf75d2ff0c60ffb546393e0a6a5e5c9b71f5584a9750af753",
+        "changes": 12748,
+        "exponent": 196741,
+        "payload": 1074236,
+        "width": 122784,
+        "total": 1583832
+      }
+    }
+  },
+  "Air-sensor": {
+    "n": 8000,
+    "nonzero": 7999,
+    "reference": 748,
+    "common": 560,
+    "fractional": 748,
+    "reciprocal_misses": 153,
+    "fdec": {
+      "matches": 748,
+      "rejected_pair_mismatches": 0,
+      "count_width": 49.12321428571428,
+      "r4": {
+        "sha256": "49a3d47eaa6e884feb1dc5defb83663cca94491b946117f57a9316d0f41812c5",
+        "changes": 0,
+        "exponent": 361,
+        "payload": 366806,
+        "width": 3102,
+        "total": 386344
+      },
+      "r0": {
+        "sha256": "49a3d47eaa6e884feb1dc5defb83663cca94491b946117f57a9316d0f41812c5",
+        "changes": 0,
+        "exponent": 361,
+        "payload": 366806,
+        "width": 3102,
+        "total": 386344
+      }
+    },
+    "pde": {
+      "matches": 555,
+      "rejected_pair_mismatches": 153,
+      "count_width": 49.15535714285714,
+      "r4": {
+        "sha256": "49a3d47eaa6e884feb1dc5defb83663cca94491b946117f57a9316d0f41812c5",
+        "changes": 0,
+        "exponent": 361,
+        "payload": 366806,
+        "width": 3102,
+        "total": 386344
+      },
+      "r0": {
+        "sha256": "49a3d47eaa6e884feb1dc5defb83663cca94491b946117f57a9316d0f41812c5",
+        "changes": 0,
+        "exponent": 361,
+        "payload": 366806,
+        "width": 3102,
+        "total": 386344
+      }
+    },
+    "ryu": {
+      "matches": 748,
+      "rejected_pair_mismatches": 0,
+      "count_width": 49.12321428571428,
+      "r4": {
+        "sha256": "49a3d47eaa6e884feb1dc5defb83663cca94491b946117f57a9316d0f41812c5",
+        "changes": 0,
+        "exponent": 361,
+        "payload": 366806,
+        "width": 3102,
+        "total": 386344
+      },
+      "r0": {
+        "sha256": "49a3d47eaa6e884feb1dc5defb83663cca94491b946117f57a9316d0f41812c5",
+        "changes": 0,
+        "exponent": 361,
+        "payload": 366806,
+        "width": 3102,
+        "total": 386344
+      }
+    }
+  },
+  "Basel-temp": {
+    "n": 100000,
+    "nonzero": 99999,
+    "reference": 99999,
+    "common": 99999,
+    "fractional": 99999,
+    "reciprocal_misses": 34783,
+    "fdec": {
+      "matches": 99999,
+      "rejected_pair_mismatches": 0,
+      "count_width": 24.32590325903259,
+      "r4": {
+        "sha256": "707fb011c1340be75fd3df8a2eb9a21b87cf9e2a6e9fef1e1268ec425f2fd4be",
+        "changes": 6594,
+        "exponent": 100341,
+        "payload": 2415696,
+        "width": 122844,
+        "total": 2838952
+      },
+      "r0": {
+        "sha256": "12109b3278aac1d8a9d94a05ac0b9043efb3481b02c41ba8fb605827282f2e3d",
+        "changes": 25839,
+        "exponent": 379326,
+        "payload": 2453487,
+        "width": 151740,
+        "total": 3184624
+      }
+    },
+    "pde": {
+      "matches": 64470,
+      "rejected_pair_mismatches": 34783,
+      "count_width": 26.208572085720856,
+      "r4": {
+        "sha256": "b428f8eb2dc3cdf58b1161e4f18c4fab013db9b0eaf47917f54ac1f776b8ac6a",
+        "changes": 23313,
+        "exponent": 358542,
+        "payload": 2869250,
+        "width": 179496,
+        "total": 3607360
+      },
+      "r0": {
+        "sha256": "1ab065309d51b6a2197b0d4207bc48a125357c6455c570e8c1c75adbfcd372fc",
+        "changes": 52045,
+        "exponent": 789673,
+        "payload": 2771116,
+        "width": 215130,
+        "total": 3975992
+      }
+    },
+    "ryu": {
+      "matches": 99999,
+      "rejected_pair_mismatches": 0,
+      "count_width": 24.32590325903259,
+      "r4": {
+        "sha256": "707fb011c1340be75fd3df8a2eb9a21b87cf9e2a6e9fef1e1268ec425f2fd4be",
+        "changes": 6594,
+        "exponent": 100341,
+        "payload": 2415696,
+        "width": 122844,
+        "total": 2838952
+      },
+      "r0": {
+        "sha256": "12109b3278aac1d8a9d94a05ac0b9043efb3481b02c41ba8fb605827282f2e3d",
+        "changes": 25839,
+        "exponent": 379326,
+        "payload": 2453487,
+        "width": 151740,
+        "total": 3184624
+      }
+    }
+  },
+  "Basel-wind": {
+    "n": 100000,
+    "nonzero": 99828,
+    "reference": 99828,
+    "common": 99828,
+    "fractional": 99459,
+    "reciprocal_misses": 28668,
+    "fdec": {
+      "matches": 99828,
+      "rejected_pair_mismatches": 0,
+      "count_width": 23.203680330167888,
+      "r4": {
+        "sha256": "b1ad37316d46b34f3d1bc6b5c6f99017283a37cc6df20380fb1cc0b18a26ca2f",
+        "changes": 9289,
+        "exponent": 146369,
+        "payload": 2557922,
+        "width": 124818,
+        "total": 3029184
+      },
+      "r0": {
+        "sha256": "5b5a8456f653e96da529c2503fd5c31adfeb6b00665003017a6e4f5b0d9360d8",
+        "changes": 46435,
+        "exponent": 768882,
+        "payload": 2566027,
+        "width": 117936,
+        "total": 3652920
+      }
+    },
+    "pde": {
+      "matches": 69060,
+      "rejected_pair_mismatches": 28668,
+      "count_width": 25.09039548022599,
+      "r4": {
+        "sha256": "09993837a955c17c2fa1a7bf308fa64af98085a838588295c194123d28da5e7e",
+        "changes": 25236,
+        "exponent": 401272,
+        "payload": 2892877,
+        "width": 153498,
+        "total": 3647720
+      },
+      "r0": {
+        "sha256": "657ed0624d899b416a7a5ede9ac649b396aaceda8cf417b5d4e7cab3d7f077ed",
+        "changes": 58059,
+        "exponent": 935722,
+        "payload": 2773139,
+        "width": 199944,
+        "total": 4108880
+      }
+    },
+    "ryu": {
+      "matches": 99828,
+      "rejected_pair_mismatches": 0,
+      "count_width": 23.203680330167888,
+      "r4": {
+        "sha256": "b1ad37316d46b34f3d1bc6b5c6f99017283a37cc6df20380fb1cc0b18a26ca2f",
+        "changes": 9289,
+        "exponent": 146369,
+        "payload": 2557922,
+        "width": 124818,
+        "total": 3029184
+      },
+      "r0": {
+        "sha256": "5b5a8456f653e96da529c2503fd5c31adfeb6b00665003017a6e4f5b0d9360d8",
+        "changes": 46435,
+        "exponent": 768882,
+        "payload": 2566027,
+        "width": 117936,
+        "total": 3652920
+      }
+    }
+  },
+  "Bird-migration": {
+    "n": 89000,
+    "nonzero": 88999,
+    "reference": 88999,
+    "common": 88999,
+    "fractional": 88997,
+    "reciprocal_misses": 34695,
+    "fdec": {
+      "matches": 88999,
+      "rejected_pair_mismatches": 0,
+      "count_width": 20.22984527916044,
+      "r4": {
+        "sha256": "ecb9a48481063375c7ea083193d1600393263e0965364db9d3d4a2311bc1e0c2",
+        "changes": 696,
+        "exponent": 13755,
+        "payload": 1190730,
+        "width": 107178,
+        "total": 1489736
+      },
+      "r0": {
+        "sha256": "f4375c271a5c9b6587235eebf882c7f79e72eba823354d81f010af1b346b9122",
+        "changes": 43394,
+        "exponent": 682334,
+        "payload": 1525178,
+        "width": 221016,
+        "total": 2606600
+      }
+    },
+    "pde": {
+      "matches": 50394,
+      "rejected_pair_mismatches": 34695,
+      "count_width": 22.269407521432825,
+      "r4": {
+        "sha256": "f6cae760649b5b6b4cc083899f1f7bc4281422a9f19cde8d244da5b47e82e7de",
+        "changes": 33496,
+        "exponent": 497350,
+        "payload": 1677514,
+        "width": 254718,
+        "total": 2607656
+      },
+      "r0": {
+        "sha256": "70c1e66b88637278994a3cfd299ca758b1d8342dd99e2a30a6858a5a1036ed10",
+        "changes": 54282,
+        "exponent": 802451,
+        "payload": 1851473,
+        "width": 232650,
+        "total": 3064648
+      }
+    },
+    "ryu": {
+      "matches": 88999,
+      "rejected_pair_mismatches": 0,
+      "count_width": 20.22984527916044,
+      "r4": {
+        "sha256": "ecb9a48481063375c7ea083193d1600393263e0965364db9d3d4a2311bc1e0c2",
+        "changes": 696,
+        "exponent": 13755,
+        "payload": 1190730,
+        "width": 107178,
+        "total": 1489736
+      },
+      "r0": {
+        "sha256": "f4375c271a5c9b6587235eebf882c7f79e72eba823354d81f010af1b346b9122",
+        "changes": 43394,
+        "exponent": 682334,
+        "payload": 1525178,
+        "width": 221016,
+        "total": 2606600
+      }
+    }
+  },
+  "Bitcoin-price": {
+    "n": 7000,
+    "nonzero": 6999,
+    "reference": 6999,
+    "common": 6999,
+    "fractional": 6998,
+    "reciprocal_misses": 1875,
+    "fdec": {
+      "matches": 6999,
+      "rejected_pair_mismatches": 0,
+      "count_width": 27.625517931133018,
+      "r4": {
+        "sha256": "0dd23c6a79884f24397b662b407c3d3b539ffb3a4b3db6f287db22077ebb95c4",
+        "changes": 0,
+        "exponent": 320,
+        "payload": 145707,
+        "width": 5760,
+        "total": 165864
+      },
+      "r0": {
+        "sha256": "dbc58a9a714cb3143d3c01688fe50c3fe927e626c3847c93b521bb99f475ec56",
+        "changes": 1309,
+        "exponent": 21939,
+        "payload": 153760,
+        "width": 13140,
+        "total": 202912
+      }
+    },
+    "pde": {
+      "matches": 4587,
+      "rejected_pair_mismatches": 1875,
+      "count_width": 29.977711101585943,
+      "r4": {
+        "sha256": "f5ac1fa560d536b6eb6a4055999c35ba70b38cec55fc99bc725ea39dc971ac8b",
+        "changes": 2036,
+        "exponent": 31491,
+        "payload": 187480,
+        "width": 21792,
+        "total": 254840
+      },
+      "r0": {
+        "sha256": "aaa3ad079c9b5d9936f1d6c0db57cfd195468153e5498527247002311e882491",
+        "changes": 3067,
+        "exponent": 48376,
+        "payload": 191937,
+        "width": 22806,
+        "total": 277192
+      }
+    },
+    "ryu": {
+      "matches": 6999,
+      "rejected_pair_mismatches": 0,
+      "count_width": 27.625517931133018,
+      "r4": {
+        "sha256": "0dd23c6a79884f24397b662b407c3d3b539ffb3a4b3db6f287db22077ebb95c4",
+        "changes": 0,
+        "exponent": 320,
+        "payload": 145707,
+        "width": 5760,
+        "total": 165864
+      },
+      "r0": {
+        "sha256": "dbc58a9a714cb3143d3c01688fe50c3fe927e626c3847c93b521bb99f475ec56",
+        "changes": 1309,
+        "exponent": 21939,
+        "payload": 153760,
+        "width": 13140,
+        "total": 202912
+      }
+    }
+  },
+  "Blockchain-tr": {
+    "n": 99000,
+    "nonzero": 98927,
+    "reference": 98927,
+    "common": 98927,
+    "fractional": 98926,
+    "reciprocal_misses": 29079,
+    "fdec": {
+      "matches": 98927,
+      "rejected_pair_mismatches": 0,
+      "count_width": 12.368483831512124,
+      "r4": {
+        "sha256": "f2dfa8fecb4d923d16c90cfa6cc2ad9a57b02ffeb2a3bc041169d5faf2ea5c53",
+        "changes": 403,
+        "exponent": 9825,
+        "payload": 996468,
+        "width": 102936,
+        "total": 1307304
+      },
+      "r0": {
+        "sha256": "c428aded37bda0e7efedeb97f83fd01404e59b18c44dd2384c793c6259ad39ba",
+        "changes": 13197,
+        "exponent": 206398,
+        "payload": 1009082,
+        "width": 100434,
+        "total": 1513984
+      }
+    },
+    "pde": {
+      "matches": 60979,
+      "rejected_pair_mismatches": 29079,
+      "count_width": 15.018629898814277,
+      "r4": {
+        "sha256": "4fc5de9d06500b6a1a29b59679b38ae30a58627db5d6812b060765769104b2af",
+        "changes": 22858,
+        "exponent": 357423,
+        "payload": 1310742,
+        "width": 146280,
+        "total": 2012520
+      },
+      "r0": {
+        "sha256": "bdf356dc0b5a7f4d4cd33f81271e634fd111b1dc46dd150f882dc659c8617149",
+        "changes": 31662,
+        "exponent": 499533,
+        "payload": 1277704,
+        "width": 151176,
+        "total": 2126488
+      }
+    },
+    "ryu": {
+      "matches": 98927,
+      "rejected_pair_mismatches": 0,
+      "count_width": 12.368483831512124,
+      "r4": {
+        "sha256": "f2dfa8fecb4d923d16c90cfa6cc2ad9a57b02ffeb2a3bc041169d5faf2ea5c53",
+        "changes": 403,
+        "exponent": 9825,
+        "payload": 996468,
+        "width": 102936,
+        "total": 1307304
+      },
+      "r0": {
+        "sha256": "c428aded37bda0e7efedeb97f83fd01404e59b18c44dd2384c793c6259ad39ba",
+        "changes": 13197,
+        "exponent": 206398,
+        "payload": 1009082,
+        "width": 100434,
+        "total": 1513984
+      }
+    }
+  },
+  "City-lat": {
+    "n": 41000,
+    "nonzero": 40999,
+    "reference": 40999,
+    "common": 40999,
+    "fractional": 40852,
+    "reciprocal_misses": 11810,
+    "fdec": {
+      "matches": 40999,
+      "rejected_pair_mismatches": 0,
+      "count_width": 17.497524329861704,
+      "r4": {
+        "sha256": "e2f8a24d56ef4201419026919541b1f31e55219d673cae30af93d2440dd5bdd5",
+        "changes": 14,
+        "exponent": 2072,
+        "payload": 831782,
+        "width": 32514,
+        "total": 948440
+      },
+      "r0": {
+        "sha256": "02b7eea55cec2c890a1cfc01e9941d5212f9ab980d66cef32ee5f468bb982a9a",
+        "changes": 13412,
+        "exponent": 218738,
+        "payload": 830281,
+        "width": 32124,
+        "total": 1163216
+      }
+    },
+    "pde": {
+      "matches": 25717,
+      "rejected_pair_mismatches": 11810,
+      "count_width": 20.316349179248274,
+      "r4": {
+        "sha256": "f2d30180376d916daa962df9fcaf789e3420a06242c29838128b2da30a26d7fd",
+        "changes": 13648,
+        "exponent": 219797,
+        "payload": 1000929,
+        "width": 74238,
+        "total": 1377040
+      },
+      "r0": {
+        "sha256": "e325914b0f2ad097e8926a0bc3fd6e8bff675bbe6411cf71991092e557334f4a",
+        "changes": 21511,
+        "exponent": 348122,
+        "payload": 982929,
+        "width": 81084,
+        "total": 1494208
+      }
+    },
+    "ryu": {
+      "matches": 40999,
+      "rejected_pair_mismatches": 0,
+      "count_width": 17.497524329861704,
+      "r4": {
+        "sha256": "e2f8a24d56ef4201419026919541b1f31e55219d673cae30af93d2440dd5bdd5",
+        "changes": 14,
+        "exponent": 2072,
+        "payload": 831782,
+        "width": 32514,
+        "total": 948440
+      },
+      "r0": {
+        "sha256": "02b7eea55cec2c890a1cfc01e9941d5212f9ab980d66cef32ee5f468bb982a9a",
+        "changes": 13412,
+        "exponent": 218738,
+        "payload": 830281,
+        "width": 32124,
+        "total": 1163216
+      }
+    }
+  },
+  "City-lon": {
+    "n": 41000,
+    "nonzero": 40998,
+    "reference": 40998,
+    "common": 40998,
+    "fractional": 40821,
+    "reciprocal_misses": 11739,
+    "fdec": {
+      "matches": 40998,
+      "rejected_pair_mismatches": 0,
+      "count_width": 17.415825162203035,
+      "r4": {
+        "sha256": "62451e117b94afbdd56177fca5455ebc9d37ac26acbaee562b81359537c73bbc",
+        "changes": 32,
+        "exponent": 2249,
+        "payload": 892590,
+        "width": 32766,
+        "total": 1009680
+      },
+      "r0": {
+        "sha256": "b837e1c5d2841ba14e5e77f4da695dc4114681b8bbcacd1d84b4a3b59ff39dd0",
+        "changes": 13710,
+        "exponent": 219429,
+        "payload": 878214,
+        "width": 39822,
+        "total": 1219536
+      }
+    },
+    "pde": {
+      "matches": 25853,
+      "rejected_pair_mismatches": 11739,
+      "count_width": 20.18898482852822,
+      "r4": {
+        "sha256": "1ed3bdc2ba7f8fb16438eafdcd25105a67aad9a9d87dddd2df48da2cb343ab27",
+        "changes": 13389,
+        "exponent": 211538,
+        "payload": 1048522,
+        "width": 77076,
+        "total": 1419208
+      },
+      "r0": {
+        "sha256": "a18f3c6b1584d9d28412bac743c840259d489a4baae30266ea89fc2811940c1d",
+        "changes": 21611,
+        "exponent": 342224,
+        "payload": 1019148,
+        "width": 84618,
+        "total": 1528064
+      }
+    },
+    "ryu": {
+      "matches": 40998,
+      "rejected_pair_mismatches": 0,
+      "count_width": 17.415825162203035,
+      "r4": {
+        "sha256": "62451e117b94afbdd56177fca5455ebc9d37ac26acbaee562b81359537c73bbc",
+        "changes": 32,
+        "exponent": 2249,
+        "payload": 892590,
+        "width": 32766,
+        "total": 1009680
+      },
+      "r0": {
+        "sha256": "b837e1c5d2841ba14e5e77f4da695dc4114681b8bbcacd1d84b4a3b59ff39dd0",
+        "changes": 13710,
+        "exponent": 219429,
+        "payload": 878214,
+        "width": 39822,
+        "total": 1219536
+      }
+    }
+  },
+  "City-temp": {
+    "n": 100000,
+    "nonzero": 99999,
+    "reference": 99999,
+    "common": 99999,
+    "fractional": 76899,
+    "reciprocal_misses": 30996,
+    "fdec": {
+      "matches": 99999,
+      "rejected_pair_mismatches": 0,
+      "count_width": 9.25491254912549,
+      "r4": {
+        "sha256": "c27750f65059a93d4333025bdcac050c9641533730d299a5bda5ac01d1b38110",
+        "changes": 696,
+        "exponent": 14117,
+        "payload": 627513,
+        "width": 64704,
+        "total": 906408
+      },
+      "r0": {
+        "sha256": "806a522c53effa6b6156d8209a6adf1e462a756c79256b4365e4bc7b63affcb4",
+        "changes": 19353,
+        "exponent": 307410,
+        "payload": 752145,
+        "width": 107046,
+        "total": 1366672
+      }
+    },
+    "pde": {
+      "matches": 61831,
+      "rejected_pair_mismatches": 30996,
+      "count_width": 14.217382173821738,
+      "r4": {
+        "sha256": "855207f594198c13cb1124bf25718e764fa5a3c1c9414bb25cfd531c8e1ac8f7",
+        "changes": 24584,
+        "exponent": 484327,
+        "payload": 1608371,
+        "width": 213186,
+        "total": 2505960
+      },
+      "r0": {
+        "sha256": "f8156f7eaa22b24a6e87e48a42b4c8e038cf4753514276cf6e96edf60653a981",
+        "changes": 51270,
+        "exponent": 969219,
+        "payload": 1454787,
+        "width": 229698,
+        "total": 2853776
+      }
+    },
+    "ryu": {
+      "matches": 99999,
+      "rejected_pair_mismatches": 0,
+      "count_width": 9.25491254912549,
+      "r4": {
+        "sha256": "c27750f65059a93d4333025bdcac050c9641533730d299a5bda5ac01d1b38110",
+        "changes": 696,
+        "exponent": 14117,
+        "payload": 627513,
+        "width": 64704,
+        "total": 906408
+      },
+      "r0": {
+        "sha256": "806a522c53effa6b6156d8209a6adf1e462a756c79256b4365e4bc7b63affcb4",
+        "changes": 19353,
+        "exponent": 307410,
+        "payload": 752145,
+        "width": 107046,
+        "total": 1366672
+      }
+    }
+  },
+  "Dew-point-temp": {
+    "n": 100000,
+    "nonzero": 99999,
+    "reference": 99999,
+    "common": 99999,
+    "fractional": 98879,
+    "reciprocal_misses": 15180,
+    "fdec": {
+      "matches": 99999,
+      "rejected_pair_mismatches": 0,
+      "count_width": 13.039860398603986,
+      "r4": {
+        "sha256": "c80b4f27c0fbd2750c8b9033eeb6355b035d96bb271c228e0a93efe30031e8c1",
+        "changes": 0,
+        "exponent": 4580,
+        "payload": 801088,
+        "width": 59250,
+        "total": 1064992
+      },
+      "r0": {
+        "sha256": "8df68244573e47176acf5ba6967987b7fadbcf1ec5348f451afd57dc2da390fd",
+        "changes": 17871,
+        "exponent": 293620,
+        "payload": 931813,
+        "width": 160014,
+        "total": 1585520
+      }
+    },
+    "pde": {
+      "matches": 76709,
+      "rejected_pair_mismatches": 15180,
+      "count_width": 16.07662076620766,
+      "r4": {
+        "sha256": "4ed4d18d6492c3412e815f65dd36078ce5a4b7cc65df004809e497f167ac0de2",
+        "changes": 19151,
+        "exponent": 296418,
+        "payload": 1428119,
+        "width": 224046,
+        "total": 2148656
+      },
+      "r0": {
+        "sha256": "ce862dfc15f7785d62d0ebb92f08276349437d10ba559910714811aba50fa02d",
+        "changes": 30180,
+        "exponent": 481814,
+        "payload": 1408191,
+        "width": 247842,
+        "total": 2337920
+      }
+    },
+    "ryu": {
+      "matches": 99999,
+      "rejected_pair_mismatches": 0,
+      "count_width": 13.039860398603986,
+      "r4": {
+        "sha256": "c80b4f27c0fbd2750c8b9033eeb6355b035d96bb271c228e0a93efe30031e8c1",
+        "changes": 0,
+        "exponent": 4580,
+        "payload": 801088,
+        "width": 59250,
+        "total": 1064992
+      },
+      "r0": {
+        "sha256": "8df68244573e47176acf5ba6967987b7fadbcf1ec5348f451afd57dc2da390fd",
+        "changes": 17871,
+        "exponent": 293620,
+        "payload": 931813,
+        "width": 160014,
+        "total": 1585520
+      }
+    }
+  },
+  "Food-price": {
+    "n": 100000,
+    "nonzero": 99999,
+    "reference": 99999,
+    "common": 99999,
+    "fractional": 49136,
+    "reciprocal_misses": 10790,
+    "fdec": {
+      "matches": 99999,
+      "rejected_pair_mismatches": 0,
+      "count_width": 9.055980559805597,
+      "r4": {
+        "sha256": "abafe00aa6dba1571de1a03657e49013240a63daa5026144430c45eae43dcad7",
+        "changes": 9523,
+        "exponent": 148117,
+        "payload": 839111,
+        "width": 104172,
+        "total": 1291472
+      },
+      "r0": {
+        "sha256": "093329f13bd86c462ae575aa5ad6c87c99f20d776cb83067de320df1fa9309cf",
+        "changes": 37317,
+        "exponent": 588025,
+        "payload": 853851,
+        "width": 98916,
+        "total": 1740864
+      }
+    },
+    "pde": {
+      "matches": 65073,
+      "rejected_pair_mismatches": 10790,
+      "count_width": 12.388503885038851,
+      "r4": {
+        "sha256": "e9bce8695262cf33c56fc7588f524b3bda4ceb37ea6e6ea2160cfdf2177e9c83",
+        "changes": 16321,
+        "exponent": 276064,
+        "payload": 1158066,
+        "width": 143040,
+        "total": 1777240
+      },
+      "r0": {
+        "sha256": "ba6eeedda5d0805dcb0c79f8bd29949694bfa9e9fa3cb26c6b5d900534e2f19b",
+        "changes": 36174,
+        "exponent": 604131,
+        "payload": 1097864,
+        "width": 140244,
+        "total": 2042312
+      }
+    },
+    "ryu": {
+      "matches": 99999,
+      "rejected_pair_mismatches": 0,
+      "count_width": 9.055980559805597,
+      "r4": {
+        "sha256": "abafe00aa6dba1571de1a03657e49013240a63daa5026144430c45eae43dcad7",
+        "changes": 9523,
+        "exponent": 148117,
+        "payload": 839111,
+        "width": 104172,
+        "total": 1291472
+      },
+      "r0": {
+        "sha256": "093329f13bd86c462ae575aa5ad6c87c99f20d776cb83067de320df1fa9309cf",
+        "changes": 37317,
+        "exponent": 588025,
+        "payload": 853851,
+        "width": 98916,
+        "total": 1740864
+      }
+    }
+  },
+  "IR-bio-temp": {
+    "n": 99000,
+    "nonzero": 98936,
+    "reference": 98936,
+    "common": 98936,
+    "fractional": 98120,
+    "reciprocal_misses": 14442,
+    "fdec": {
+      "matches": 98936,
+      "rejected_pair_mismatches": 0,
+      "count_width": 8.444085065092585,
+      "r4": {
+        "sha256": "b1cfa2eb7a9c8bc706e6d9b9a59f084a1ea77c057932476e867ad96c465bf02f",
+        "changes": 142,
+        "exponent": 6295,
+        "payload": 289554,
+        "width": 39150,
+        "total": 533072
+      },
+      "r0": {
+        "sha256": "44fde4c8a134373719ee7e9a2003e414c88ed1ac89931d7559c34df021176544",
+        "changes": 15386,
+        "exponent": 229183,
+        "payload": 433933,
+        "width": 102270,
+        "total": 963456
+      }
+    },
+    "pde": {
+      "matches": 74911,
+      "rejected_pair_mismatches": 14442,
+      "count_width": 11.594778442629579,
+      "r4": {
+        "sha256": "ac9f89523743647cfce74f8f6f48de93a802670fcac32d8e0994e1d6fa09da18",
+        "changes": 12850,
+        "exponent": 202378,
+        "payload": 769604,
+        "width": 138084,
+        "total": 1308136
+      },
+      "r0": {
+        "sha256": "aeb6a3b9ab163a8d24cba4b816880098ac8d7ada8a9a333b3ab1378cdb0b3d84",
+        "changes": 22094,
+        "exponent": 345008,
+        "payload": 785304,
+        "width": 156954,
+        "total": 1485336
+      }
+    },
+    "ryu": {
+      "matches": 98936,
+      "rejected_pair_mismatches": 0,
+      "count_width": 8.444085065092585,
+      "r4": {
+        "sha256": "b1cfa2eb7a9c8bc706e6d9b9a59f084a1ea77c057932476e867ad96c465bf02f",
+        "changes": 142,
+        "exponent": 6295,
+        "payload": 289554,
+        "width": 39150,
+        "total": 533072
+      },
+      "r0": {
+        "sha256": "44fde4c8a134373719ee7e9a2003e414c88ed1ac89931d7559c34df021176544",
+        "changes": 15386,
+        "exponent": 229183,
+        "payload": 433933,
+        "width": 102270,
+        "total": 963456
+      }
+    }
+  },
+  "PM10-dust": {
+    "n": 93000,
+    "nonzero": 92999,
+    "reference": 92999,
+    "common": 92999,
+    "fractional": 91748,
+    "reciprocal_misses": 9177,
+    "fdec": {
+      "matches": 92999,
+      "rejected_pair_mismatches": 0,
+      "count_width": 3.6970935171345927,
+      "r4": {
+        "sha256": "ffa84948e0a199ee098ba878a1f545fc8f927a82a8cf584e1785cc275a986edd",
+        "changes": 515,
+        "exponent": 11500,
+        "payload": 225024,
+        "width": 37542,
+        "total": 460136
+      },
+      "r0": {
+        "sha256": "4bbb517cf2d10ede72de1add77ee86313d371db8f4bb2b8ba4f06202c758a364",
+        "changes": 6908,
+        "exponent": 107875,
+        "payload": 255802,
+        "width": 45888,
+        "total": 595640
+      }
+    },
+    "pde": {
+      "matches": 81165,
+      "rejected_pair_mismatches": 9177,
+      "count_width": 5.078925579844944,
+      "r4": {
+        "sha256": "dedda442ac56d540d35b2257f5d859db42c6ed0e7751dc188cc83aa3aeac2183",
+        "changes": 7796,
+        "exponent": 130981,
+        "payload": 434166,
+        "width": 72216,
+        "total": 823440
+      },
+      "r0": {
+        "sha256": "72c3fbabbc1d469f2e1b00d05834992efc5650cb387411636d2fa002a379570f",
+        "changes": 14745,
+        "exponent": 244805,
+        "payload": 398288,
+        "width": 79848,
+        "total": 909016
+      }
+    },
+    "ryu": {
+      "matches": 92999,
+      "rejected_pair_mismatches": 0,
+      "count_width": 3.6970935171345927,
+      "r4": {
+        "sha256": "ffa84948e0a199ee098ba878a1f545fc8f927a82a8cf584e1785cc275a986edd",
+        "changes": 515,
+        "exponent": 11500,
+        "payload": 225024,
+        "width": 37542,
+        "total": 460136
+      },
+      "r0": {
+        "sha256": "4bbb517cf2d10ede72de1add77ee86313d371db8f4bb2b8ba4f06202c758a364",
+        "changes": 6908,
+        "exponent": 107875,
+        "payload": 255802,
+        "width": 45888,
+        "total": 595640
+      }
+    }
+  },
+  "POI-lat": {
+    "n": 100000,
+    "nonzero": 99998,
+    "reference": 9620,
+    "common": 4755,
+    "fractional": 9620,
+    "reciprocal_misses": 4466,
+    "fdec": {
+      "matches": 9620,
+      "rejected_pair_mismatches": 0,
+      "count_width": 49.390746582544686,
+      "r4": {
+        "sha256": "39fc1568cf1c961a7e8cc380b538a0cc33068ba02ce0876e162e9498cf68dec5",
+        "changes": 0,
+        "exponent": 4471,
+        "payload": 5457582,
+        "width": 106488,
+        "total": 5768616
+      },
+      "r0": {
+        "sha256": "39fc1568cf1c961a7e8cc380b538a0cc33068ba02ce0876e162e9498cf68dec5",
+        "changes": 0,
+        "exponent": 4471,
+        "payload": 5457582,
+        "width": 106488,
+        "total": 5768616
+      }
+    },
+    "pde": {
+      "matches": 4737,
+      "rejected_pair_mismatches": 4466,
+      "count_width": 49.40315457413249,
+      "r4": {
+        "sha256": "39fc1568cf1c961a7e8cc380b538a0cc33068ba02ce0876e162e9498cf68dec5",
+        "changes": 0,
+        "exponent": 4471,
+        "payload": 5457582,
+        "width": 106488,
+        "total": 5768616
+      },
+      "r0": {
+        "sha256": "39fc1568cf1c961a7e8cc380b538a0cc33068ba02ce0876e162e9498cf68dec5",
+        "changes": 0,
+        "exponent": 4471,
+        "payload": 5457582,
+        "width": 106488,
+        "total": 5768616
+      }
+    },
+    "ryu": {
+      "matches": 9620,
+      "rejected_pair_mismatches": 0,
+      "count_width": 49.390746582544686,
+      "r4": {
+        "sha256": "39fc1568cf1c961a7e8cc380b538a0cc33068ba02ce0876e162e9498cf68dec5",
+        "changes": 0,
+        "exponent": 4471,
+        "payload": 5457582,
+        "width": 106488,
+        "total": 5768616
+      },
+      "r0": {
+        "sha256": "39fc1568cf1c961a7e8cc380b538a0cc33068ba02ce0876e162e9498cf68dec5",
+        "changes": 0,
+        "exponent": 4471,
+        "payload": 5457582,
+        "width": 106488,
+        "total": 5768616
+      }
+    }
+  },
+  "POI-lon": {
+    "n": 100000,
+    "nonzero": 99995,
+    "reference": 4615,
+    "common": 2478,
+    "fractional": 4615,
+    "reciprocal_misses": 1653,
+    "fdec": {
+      "matches": 4615,
+      "rejected_pair_mismatches": 0,
+      "count_width": 48.39749798224374,
+      "r4": {
+        "sha256": "f56f7ba9a9156ae5cf63bf75cb85f0df95f884afa10c07c413e7c45952131528",
+        "changes": 0,
+        "exponent": 4554,
+        "payload": 5600418,
+        "width": 78726,
+        "total": 5883768
+      },
+      "r0": {
+        "sha256": "f56f7ba9a9156ae5cf63bf75cb85f0df95f884afa10c07c413e7c45952131528",
+        "changes": 0,
+        "exponent": 4554,
+        "payload": 5600418,
+        "width": 78726,
+        "total": 5883768
+      }
+    },
+    "pde": {
+      "matches": 2442,
+      "rejected_pair_mismatches": 1653,
+      "count_width": 48.44471347861178,
+      "r4": {
+        "sha256": "f56f7ba9a9156ae5cf63bf75cb85f0df95f884afa10c07c413e7c45952131528",
+        "changes": 0,
+        "exponent": 4554,
+        "payload": 5600418,
+        "width": 78726,
+        "total": 5883768
+      },
+      "r0": {
+        "sha256": "f56f7ba9a9156ae5cf63bf75cb85f0df95f884afa10c07c413e7c45952131528",
+        "changes": 0,
+        "exponent": 4554,
+        "payload": 5600418,
+        "width": 78726,
+        "total": 5883768
+      }
+    },
+    "ryu": {
+      "matches": 4615,
+      "rejected_pair_mismatches": 0,
+      "count_width": 48.39749798224374,
+      "r4": {
+        "sha256": "f56f7ba9a9156ae5cf63bf75cb85f0df95f884afa10c07c413e7c45952131528",
+        "changes": 0,
+        "exponent": 4554,
+        "payload": 5600418,
+        "width": 78726,
+        "total": 5883768
+      },
+      "r0": {
+        "sha256": "f56f7ba9a9156ae5cf63bf75cb85f0df95f884afa10c07c413e7c45952131528",
+        "changes": 0,
+        "exponent": 4554,
+        "payload": 5600418,
+        "width": 78726,
+        "total": 5883768
+      }
+    }
+  },
+  "SSD-bench": {
+    "n": 8000,
+    "nonzero": 7999,
+    "reference": 7999,
+    "common": 7999,
+    "fractional": 7375,
+    "reciprocal_misses": 2897,
+    "fdec": {
+      "matches": 7999,
+      "rejected_pair_mismatches": 0,
+      "count_width": 11.342417802225278,
+      "r4": {
+        "sha256": "5cc3f45948f7467f1c5b96e6d2bcf5ca5a3da68111ef4e3562fbc0da02206986",
+        "changes": 44,
+        "exponent": 917,
+        "payload": 74853,
+        "width": 5472,
+        "total": 97312
+      },
+      "r0": {
+        "sha256": "9e22ca10fa1c9478c1527061582678b827f6aff531dab6c1b4aa1595ae44956f",
+        "changes": 725,
+        "exponent": 11455,
+        "payload": 73414,
+        "width": 5262,
+        "total": 106208
+      }
+    },
+    "pde": {
+      "matches": 4397,
+      "rejected_pair_mismatches": 2897,
+      "count_width": 16.64333041630204,
+      "r4": {
+        "sha256": "f545915dd0503399800c112c7c96f9550630313de8db09f8105e7ffe0fcefa40",
+        "changes": 1561,
+        "exponent": 31046,
+        "payload": 118565,
+        "width": 11580,
+        "total": 177264
+      },
+      "r0": {
+        "sha256": "0fed0c8ceefcc41886e2152a327272c3b142fee641a4cdcde7d4754dcc552c96",
+        "changes": 2603,
+        "exponent": 48033,
+        "payload": 113542,
+        "width": 11016,
+        "total": 188664
+      }
+    },
+    "ryu": {
+      "matches": 7999,
+      "rejected_pair_mismatches": 0,
+      "count_width": 11.342417802225278,
+      "r4": {
+        "sha256": "5cc3f45948f7467f1c5b96e6d2bcf5ca5a3da68111ef4e3562fbc0da02206986",
+        "changes": 44,
+        "exponent": 917,
+        "payload": 74853,
+        "width": 5472,
+        "total": 97312
+      },
+      "r0": {
+        "sha256": "9e22ca10fa1c9478c1527061582678b827f6aff531dab6c1b4aa1595ae44956f",
+        "changes": 725,
+        "exponent": 11455,
+        "payload": 73414,
+        "width": 5262,
+        "total": 106208
+      }
+    }
+  },
+  "Stocks-DE": {
+    "n": 100000,
+    "nonzero": 99999,
+    "reference": 99999,
+    "common": 99999,
+    "fractional": 99152,
+    "reciprocal_misses": 15015,
+    "fdec": {
+      "matches": 99999,
+      "rejected_pair_mismatches": 0,
+      "count_width": 13.88058880588806,
+      "r4": {
+        "sha256": "4028a52f40530b2b592b7e07e8028c49a3655de90245eb21b64d15c03314da3e",
+        "changes": 1680,
+        "exponent": 27641,
+        "payload": 599979,
+        "width": 64680,
+        "total": 892376
+      },
+      "r0": {
+        "sha256": "db4f5f4a2a35acc94f4e62873a3ab4c2c86cdbff259b769bec8c8467bacf70b0",
+        "changes": 41894,
+        "exponent": 629069,
+        "payload": 931103,
+        "width": 220590,
+        "total": 1980832
+      }
+    },
+    "pde": {
+      "matches": 77148,
+      "rejected_pair_mismatches": 15015,
+      "count_width": 16.46478464784648,
+      "r4": {
+        "sha256": "6a55c8609e2ff003f2c1bd125efa8f96ef6a813c3cf7402e40eccd92dd51bfc3",
+        "changes": 20293,
+        "exponent": 317674,
+        "payload": 1108522,
+        "width": 231342,
+        "total": 1857608
+      },
+      "r0": {
+        "sha256": "651806dc18c8dc76f753fae185cd7424c5ff3e83b5c4caf750319fd014cd7f43",
+        "changes": 47270,
+        "exponent": 725629,
+        "payload": 1289641,
+        "width": 294996,
+        "total": 2510336
+      }
+    },
+    "ryu": {
+      "matches": 99999,
+      "rejected_pair_mismatches": 0,
+      "count_width": 13.88058880588806,
+      "r4": {
+        "sha256": "4028a52f40530b2b592b7e07e8028c49a3655de90245eb21b64d15c03314da3e",
+        "changes": 1680,
+        "exponent": 27641,
+        "payload": 599979,
+        "width": 64680,
+        "total": 892376
+      },
+      "r0": {
+        "sha256": "db4f5f4a2a35acc94f4e62873a3ab4c2c86cdbff259b769bec8c8467bacf70b0",
+        "changes": 41894,
+        "exponent": 629069,
+        "payload": 931103,
+        "width": 220590,
+        "total": 1980832
+      }
+    }
+  },
+  "Stocks-UK": {
+    "n": 100000,
+    "nonzero": 99999,
+    "reference": 99999,
+    "common": 99999,
+    "fractional": 81898,
+    "reciprocal_misses": 20687,
+    "fdec": {
+      "matches": 99999,
+      "rejected_pair_mismatches": 0,
+      "count_width": 13.56710567105671,
+      "r4": {
+        "sha256": "db5890fc06c10b34c71838f191ce1f3e7dd4ba046af467ebf4a96c86d6552597",
+        "changes": 1115,
+        "exponent": 19645,
+        "payload": 563596,
+        "width": 62766,
+        "total": 846080
+      },
+      "r0": {
+        "sha256": "4dd18c090da1b0fd82e0bb669b26ea207de9add2de860e991b26739ceb030dd5",
+        "changes": 34798,
+        "exponent": 543577,
+        "payload": 836389,
+        "width": 201546,
+        "total": 1781584
+      }
+    },
+    "pde": {
+      "matches": 62565,
+      "rejected_pair_mismatches": 20687,
+      "count_width": 18.463424634246344,
+      "r4": {
+        "sha256": "77108ddcc95e868fbadf4db40ba8f609363e399565fd21b40a1faf3405e0e950",
+        "changes": 19167,
+        "exponent": 359600,
+        "payload": 1287656,
+        "width": 212832,
+        "total": 2060160
+      },
+      "r0": {
+        "sha256": "9311b68bd10479907134dc5a34b5e19ef731e896d85b6266da801856b1cd3a3c",
+        "changes": 40487,
+        "exponent": 700519,
+        "payload": 1427615,
+        "width": 261234,
+        "total": 2589440
+      }
+    },
+    "ryu": {
+      "matches": 99999,
+      "rejected_pair_mismatches": 0,
+      "count_width": 13.56710567105671,
+      "r4": {
+        "sha256": "db5890fc06c10b34c71838f191ce1f3e7dd4ba046af467ebf4a96c86d6552597",
+        "changes": 1115,
+        "exponent": 19645,
+        "payload": 563596,
+        "width": 62766,
+        "total": 846080
+      },
+      "r0": {
+        "sha256": "4dd18c090da1b0fd82e0bb669b26ea207de9add2de860e991b26739ceb030dd5",
+        "changes": 34798,
+        "exponent": 543577,
+        "payload": 836389,
+        "width": 201546,
+        "total": 1781584
+      }
+    }
+  },
+  "Stocks-USA": {
+    "n": 100000,
+    "nonzero": 99999,
+    "reference": 99999,
+    "common": 99999,
+    "fractional": 98558,
+    "reciprocal_misses": 14782,
+    "fdec": {
+      "matches": 99999,
+      "rejected_pair_mismatches": 0,
+      "count_width": 12.612856128561285,
+      "r4": {
+        "sha256": "04e6374ab7207660ec064b03f17e6c9a211cd9bb8895fe9ebd42258781a78c2a",
+        "changes": 95,
+        "exponent": 5718,
+        "payload": 396066,
+        "width": 46392,
+        "total": 648248
+      },
+      "r0": {
+        "sha256": "b0e9d4eca6628f4721ced6c3f54f440d1ec87dfa029c23df265873716bb40d81",
+        "changes": 20679,
+        "exponent": 334303,
+        "payload": 560009,
+        "width": 152814,
+        "total": 1247200
+      }
+    },
+    "pde": {
+      "matches": 78413,
+      "rejected_pair_mismatches": 14782,
+      "count_width": 15.471334713347133,
+      "r4": {
+        "sha256": "25c1d88df60e86775815d4b2f704416b9c2111e09270a9e19a7137eea71f567e",
+        "changes": 16872,
+        "exponent": 269281,
+        "payload": 962365,
+        "width": 204552,
+        "total": 1636272
+      },
+      "r0": {
+        "sha256": "97f6917e95b25241609dd704effa9820a6efca401a94dcf2caa4969dd1684963",
+        "changes": 30116,
+        "exponent": 489528,
+        "payload": 997098,
+        "width": 232068,
+        "total": 1918768
+      }
+    },
+    "ryu": {
+      "matches": 99999,
+      "rejected_pair_mismatches": 0,
+      "count_width": 12.612856128561285,
+      "r4": {
+        "sha256": "04e6374ab7207660ec064b03f17e6c9a211cd9bb8895fe9ebd42258781a78c2a",
+        "changes": 95,
+        "exponent": 5718,
+        "payload": 396066,
+        "width": 46392,
+        "total": 648248
+      },
+      "r0": {
+        "sha256": "b0e9d4eca6628f4721ced6c3f54f440d1ec87dfa029c23df265873716bb40d81",
+        "changes": 20679,
+        "exponent": 334303,
+        "payload": 560009,
+        "width": 152814,
+        "total": 1247200
+      }
+    }
+  },
+  "Wind-Speed": {
+    "n": 99000,
+    "nonzero": 98999,
+    "reference": 98999,
+    "common": 98999,
+    "fractional": 98988,
+    "reciprocal_misses": 4943,
+    "fdec": {
+      "matches": 98999,
+      "rejected_pair_mismatches": 0,
+      "count_width": 4.38850897483813,
+      "r4": {
+        "sha256": "bacf0d7c398ad1b3f80cebba52801db1e50a7a48c7303bbe1041c88acfbdad3a",
+        "changes": 2,
+        "exponent": 4490,
+        "payload": 473744,
+        "width": 50520,
+        "total": 726824
+      },
+      "r0": {
+        "sha256": "c08936aad790b03faca74b1837df611338891b32d733410bea3f09de1d37f0ec",
+        "changes": 18716,
+        "exponent": 300309,
+        "payload": 518935,
+        "width": 52986,
+        "total": 1070304
+      }
+    },
+    "pde": {
+      "matches": 92374,
+      "rejected_pair_mismatches": 4943,
+      "count_width": 5.129647774219942,
+      "r4": {
+        "sha256": "5716df620f54ceaef11851c344b2f2a4bf75708f089410c25fc18523e9469a83",
+        "changes": 5437,
+        "exponent": 87120,
+        "payload": 610497,
+        "width": 77202,
+        "total": 972896
+      },
+      "r0": {
+        "sha256": "1c92addafe65e788537479f6a4d2caeac0fbce61f777ca709af472e079493bf3",
+        "changes": 20987,
+        "exponent": 336539,
+        "payload": 610216,
+        "width": 83472,
+        "total": 1228304
+      }
+    },
+    "ryu": {
+      "matches": 98999,
+      "rejected_pair_mismatches": 0,
+      "count_width": 4.38850897483813,
+      "r4": {
+        "sha256": "bacf0d7c398ad1b3f80cebba52801db1e50a7a48c7303bbe1041c88acfbdad3a",
+        "changes": 2,
+        "exponent": 4490,
+        "payload": 473744,
+        "width": 50520,
+        "total": 726824
+      },
+      "r0": {
+        "sha256": "c08936aad790b03faca74b1837df611338891b32d733410bea3f09de1d37f0ec",
+        "changes": 18716,
+        "exponent": 300309,
+        "payload": 518935,
+        "width": 52986,
+        "total": 1070304
+      }
+    }
+  },
+  "Multi-motion": {
+    "n": 242000,
+    "nonzero": 241996,
+    "reference": 241996,
+    "common": 241996,
+    "fractional": 241996,
+    "reciprocal_misses": 76256,
+    "fdec": {
+      "matches": 241996,
+      "rejected_pair_mismatches": 0,
+      "count_width": 22.11793996594985,
+      "r4": {
+        "sha256": "b851a25a976eda456f9d0dfb5fdb5213773a2c2025ab90d2fbae1b0bd7b12b18",
+        "changes": 28,
+        "exponent": 11292,
+        "payload": 4174417,
+        "width": 96972,
+        "total": 4766752
+      },
+      "r0": {
+        "sha256": "cfa8408c53769bb9f8256663bade842f8cd0cbe358c50f192c57b7ca93412afe",
+        "changes": 42856,
+        "exponent": 661600,
+        "payload": 4992152,
+        "width": 233430,
+        "total": 6371256
+      }
+    },
+    "pde": {
+      "matches": 163619,
+      "rejected_pair_mismatches": 76256,
+      "count_width": 24.159196846228863,
+      "r4": {
+        "sha256": "d16f8afcdaf5a827db16dd97c007230c3dcaab97c5ca58ea7ccfb14a87aef63a",
+        "changes": 53402,
+        "exponent": 837535,
+        "payload": 6006665,
+        "width": 388974,
+        "total": 7717248
+      },
+      "r0": {
+        "sha256": "1e060be572e7e299afa1fba9a3d749ab1ac7b60d8a3d7329806c883bab67db62",
+        "changes": 103359,
+        "exponent": 1646422,
+        "payload": 5580783,
+        "width": 492558,
+        "total": 8203840
+      }
+    },
+    "ryu": {
+      "matches": 241996,
+      "rejected_pair_mismatches": 0,
+      "count_width": 22.11793996594985,
+      "r4": {
+        "sha256": "b851a25a976eda456f9d0dfb5fdb5213773a2c2025ab90d2fbae1b0bd7b12b18",
+        "changes": 28,
+        "exponent": 11292,
+        "payload": 4174417,
+        "width": 96972,
+        "total": 4766752
+      },
+      "r0": {
+        "sha256": "cfa8408c53769bb9f8256663bade842f8cd0cbe358c50f192c57b7ca93412afe",
+        "changes": 42856,
+        "exponent": 661600,
+        "payload": 4992152,
+        "width": 233430,
+        "total": 6371256
+      }
+    }
+  },
+  "Pulse-transit": {
+    "n": 4000,
+    "nonzero": 3999,
+    "reference": 3999,
+    "common": 3999,
+    "fractional": 3995,
+    "reciprocal_misses": 509,
+    "fdec": {
+      "matches": 3999,
+      "rejected_pair_mismatches": 0,
+      "count_width": 22.568892223055762,
+      "r4": {
+        "sha256": "fccba6025526a16afcae9a5e3a64fec50d4923b65d6f97bd35e3b9583e34bce9",
+        "changes": 0,
+        "exponent": 191,
+        "payload": 26283,
+        "width": 1248,
+        "total": 35792
+      },
+      "r0": {
+        "sha256": "4a55123f337d0c52fce5e8bae3d9c864ede973901391c70bfe210ecc56f24e1e",
+        "changes": 718,
+        "exponent": 11164,
+        "payload": 37882,
+        "width": 5448,
+        "total": 62568
+      }
+    },
+    "pde": {
+      "matches": 3064,
+      "rejected_pair_mismatches": 509,
+      "count_width": 25.008502125531383,
+      "r4": {
+        "sha256": "5b6b2b87e6a1cd6b7a6b1b55693a0d65ef5add7bff707c4f18f2941634a32826",
+        "changes": 620,
+        "exponent": 9211,
+        "payload": 50587,
+        "width": 7236,
+        "total": 75104
+      },
+      "r0": {
+        "sha256": "3be6ff6d974b31292b84f88bf7ef85e769fb0b7e34bc7961711d95ee7d9e06fe",
+        "changes": 1139,
+        "exponent": 17106,
+        "payload": 56406,
+        "width": 9054,
+        "total": 90640
+      }
+    },
+    "ryu": {
+      "matches": 3999,
+      "rejected_pair_mismatches": 0,
+      "count_width": 22.568892223055762,
+      "r4": {
+        "sha256": "fccba6025526a16afcae9a5e3a64fec50d4923b65d6f97bd35e3b9583e34bce9",
+        "changes": 0,
+        "exponent": 191,
+        "payload": 26283,
+        "width": 1248,
+        "total": 35792
+      },
+      "r0": {
+        "sha256": "4a55123f337d0c52fce5e8bae3d9c864ede973901391c70bfe210ecc56f24e1e",
+        "changes": 718,
+        "exponent": 11164,
+        "payload": 37882,
+        "width": 5448,
+        "total": 62568
+      }
+    }
+  }
+}

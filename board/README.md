@@ -1,0 +1,19 @@
+# STM32H750 and W25Q256 (Tables 6–7, Figure 8, recovery)
+
+The device overlay is separate from the PC build. It uses callbacks for storage, the scalar DO decoder, and optional bitmap indexes for recovery only. The generated project includes all six codecs plus raw binary64. The [Elf and SElf\* ports](../LICENSES/Elf-SElfStar.txt) are for noncommercial use only. Relinking can change addresses, code sizes, stack paths and cycle counts.
+
+1. Run `make prepare DATA=/path/to/data` at the artifact root. This also produces `build/headers` with the first 1,000–2,000 values per file (41,200 total). Obtain [NORENV](https://github.com/HNFFS/NORENV) with its `hh` branch history. Run `python3 board/prepare.py /path/to/NORENV` from the artifact root. This reads the pinned Git object and assembles a fresh `build/NORENV` rather than editing the original. Do not publish the build directory.
+2. Open `build/NORENV/USER/NORENV.uvprojx` in Keil µVision, target NORENV, STM32H750, 400 MHz, Arm Compiler 5.06 update 4 build 422. Verify the actual compile command: `--c99 --cpu Cortex-M7.fp.dp -g -O2 --split_sections --fpmode=ieee_no_fenv`. Confirm `USE_HAL_DRIVER,STM32H750xx,FDEC_EXTERNAL_FLASH,FDEC_SCALAR_ONLY,FDEC_ENABLE_INDEX,FDEC_BOARD_FASTPOW,RYU_ONLY_64_BIT_OPS,PAPER_EXPORT_STREAMS=1`. Do not define `FDEC_BOARD_PDE`. Retain both burst reads, DWT diagnostics and three rounds. The assembler does not flash hardware.
+3. **NOR testing is destructive.** Leave `PAPER_RUN_NOR=0` unless the complete range `0x01F00000..0x01F07FFF` on the external W25Q256 is reserved for destructive testing and contains nothing needed. Only then add `PAPER_RUN_NOR=1`. The analysis below requires both media. Use ST-Link and 115200 baud UART with timestamps disabled.
+4. For each header, change the three defaults in the generated `USER/paper_benchmark.c`: e.g. `"../Elf/c_export/Air_pressure_data.h"`, `Air_pressure_data`, `"Air-Pressure"`. Rebuild, flash and reset once. Save one ASCII file `build/logs/Air-Pressure.txt` from `config,dwt_probe` through `done,paper_benchmark`. Names must match headers ignoring case and converting underscores to hyphens. Preserve Wind-Speed's `NORENV.axf`, `NORENV.htm`, `NORENV.map` and `NORENV_NORENV.dep` locally for code and stack analysis.
+
+```sh
+A=compress_measure/evaluation/on_board/paper-protocol
+python3 "$A/verify_streams.py" build/logs --headers build/headers
+python3 "$A/analyze_board.py" --synced --logs build/logs --headers build/headers --output build/board
+python3 "$A/analyze_memory.py" --obj /path/to/Wind-Speed/OBJ --output build/board
+```
+
+The first command compares exported binary64 with the headers, then checks the NOR F-Dec and DO streams on the PC. The second reports the median of three cycles per segment/medium divided by 400 MHz and sample count, then arithmetic means across series. Includes codec and storage access, not erasure. Each firmware replays the **same synthetic recovery workload**, not its input trace: three repetitions with 294 F-Dec and 187 DO checkpoints per medium. The NOR maxima include lookup and recovery of the last independent 512-byte block. These are observed times, not physical power-cut guarantees.
+
+Memory analysis requires `arm-none-eabi-readelf` and `gdb-multiarch`. Count the union of project functions once, add static storage (including fixed I/O) and the larger estimated stack including one state; exclude benchmark inputs, drivers and heap. Only SElf* uses heap tables. This is not peak RAM. `test-6/stack.py --obj ... --output build/board` is intentionally locked to the original AXF and call graph. It verifies library aliases, tail calls and bounded recursion using a manual disassembly audit. For a new binary re-audit those paths and IDs before using a new digest; never override the check blindly. The original proprietary build outputs and serial dumps containing input data are not shipped. The reported totals can be checked without Keil via `make plots`.
